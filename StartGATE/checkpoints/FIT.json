@@ -1,0 +1,34 @@
+{
+  "selected_rounds": 14,
+  "best_validation_AUPR": null,
+  "epochs_run": 14,
+  "training_config": {
+    "model": {
+      "hidden_dim": 128,
+      "num_layers": 2,
+      "heads": 4,
+      "dropout": 0.5,
+      "conditioner_hidden_dim": 64,
+      "conditioner_dropout": 0.5,
+      "use_mutation_identity": false,
+      "use_dynamic_attention": false,
+      "asymmetric": false,
+      "multipath_readout": false
+    },
+    "optimizer": {
+      "learning_rate": 0.0001,
+      "weight_decay": 0.0005
+    },
+    "training": {
+      "batch_size": 32,
+      "label_smoothing": 0.1,
+      "gradient_clip_norm": 1.0,
+      "max_rounds": 100,
+      "patience": 15
+    }
+  },
+  "train_count": 3506,
+  "validation_count": 0,
+  "seed": 20230226,
+  "selection_metric": "trapezoidal_AUPR"
+}

@@ -1,0 +1,13 @@
+numpy>=1.24,<2.0
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.11
+torch>=2.1
+torch-geometric>=2.4
+transformers>=4.36,<5
+biopython>=1.83
+einops>=0.7
+accelerate>=0.26
+bioframe>=0.7
+zarr>=2.16,<3
+gpn @ git+https://github.com/songlab-cal/gpn.git@05b23c54c572813810c094b31031901f7109575b

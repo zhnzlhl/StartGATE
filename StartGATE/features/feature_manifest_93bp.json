@@ -1,0 +1,55 @@
+{
+  "gpn": {
+    "protocol": "full4383_disjoint_symmetric15_v1",
+    "signature": {
+      "package": "bf5fde1810ed27a65c7dbe014ca831b610d773f15e3d5c7744f6785dae299c63",
+      "length": 93,
+      "windows": "46b1ee2c9b9a785d27b4843965aa2332d6371763360d2a9cffef397b3223c932",
+      "runtime": "138f3126b354ace05b9c80e6117ca1cb73dc46b576bad14e43bd6343fecd7938",
+      "family": "gpn"
+    },
+    "files": {
+      "gpn.npy": "046ada7bc19440fa87f746663d7e74535888202f0b030fd8de67d004159e403e",
+      "gpn128.npy": "70a64681971833ae97a8d9bbbcde34a4db6a37ae8e9f26d3c4f0beaca4323268"
+    }
+  },
+  "hyena": {
+    "protocol": "full4383_disjoint_symmetric15_v1",
+    "signature": {
+      "package": "bf5fde1810ed27a65c7dbe014ca831b610d773f15e3d5c7744f6785dae299c63",
+      "length": 93,
+      "windows": "46b1ee2c9b9a785d27b4843965aa2332d6371763360d2a9cffef397b3223c932",
+      "runtime": "138f3126b354ace05b9c80e6117ca1cb73dc46b576bad14e43bd6343fecd7938",
+      "family": "hyena"
+    },
+    "files": {
+      "hyena.npy": "2129dbc010630391b0dbfff568159911564e3b2590d8c730f53433ca1eff95e6"
+    }
+  },
+  "calm": {
+    "protocol": "full4383_disjoint_symmetric15_v1",
+    "signature": {
+      "package": "bf5fde1810ed27a65c7dbe014ca831b610d773f15e3d5c7744f6785dae299c63",
+      "length": 93,
+      "windows": "46b1ee2c9b9a785d27b4843965aa2332d6371763360d2a9cffef397b3223c932",
+      "runtime": "138f3126b354ace05b9c80e6117ca1cb73dc46b576bad14e43bd6343fecd7938",
+      "family": "calm"
+    },
+    "files": {
+      "calm.npy": "9d21b201e68224c359727515e1020ade28bbd59f8c76ab113efe4efe6aa78095"
+    }
+  },
+  "coevolution": {
+    "protocol": "full4383_disjoint_symmetric15_v1",
+    "signature": {
+      "package": "bf5fde1810ed27a65c7dbe014ca831b610d773f15e3d5c7744f6785dae299c63",
+      "length": 93,
+      "windows": "46b1ee2c9b9a785d27b4843965aa2332d6371763360d2a9cffef397b3223c932",
+      "runtime": "138f3126b354ace05b9c80e6117ca1cb73dc46b576bad14e43bd6343fecd7938",
+      "family": "coevolution"
+    },
+    "files": {
+      "coevolution.npy": "61623de17571fbaee829c37d4c1f62926067a21f6b5cf3ec0b263e4778823fce"
+    }
+  }
+}

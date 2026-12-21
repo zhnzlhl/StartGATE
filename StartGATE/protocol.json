@@ -1,0 +1,22 @@
+{
+  "protocol": "full4383_disjoint_unified93_gpn64_v1",
+  "feature_protocol": "unified_symmetric_codon_93_gpn64_v1",
+  "window_anchor": "symmetric_codon_45_3_45",
+  "gpn_window_offset": "pos-64",
+  "gpn_variant_block_index": 63,
+  "graph_bp": 93,
+  "transcript_nt": 93,
+  "upstream_nt": 45,
+  "coding_width_nt": 48,
+  "annotation_dim": 13,
+  "total_rows": 4383,
+  "development_rows": 3506,
+  "independent_test_rows": 877,
+  "clinvar159_rows": 159,
+  "model_seed": 20230226,
+  "rule_split_seed": 20230227,
+  "protected_positions": [
+    "mutation_window_index",
+    "verified_start_codon_positions"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "rows": 159,
+  "width_nt": 93,
+  "upstream_nt": 45,
+  "coding_width_nt": 48,
+  "columns": [
+    "b_log_affected",
+    "b_fraction",
+    "b_log_unaffected_starts",
+    "b_mane",
+    "r_original_kozak",
+    "r_candidate_fraction",
+    "r_first_distance_log",
+    "r_strong_candidate_fraction",
+    "r_first_candidate_kozak",
+    "r_early_candidate_count_log",
+    "mane_window_has_atg",
+    "mane_window_first_distance_log",
+    "mane_window_first_distance_fraction"
+  ],
+  "missing_by_column": {
+    "b_log_affected": 9,
+    "b_fraction": 9,
+    "b_log_unaffected_starts": 9,
+    "b_mane": 9,
+    "r_original_kozak": 10,
+    "r_candidate_fraction": 10,
+    "r_first_distance_log": 148,
+    "r_strong_candidate_fraction": 10,
+    "r_first_candidate_kozak": 148,
+    "r_early_candidate_count_log": 10,
+    "mane_window_has_atg": 25,
+    "mane_window_first_distance_log": 151,
+    "mane_window_first_distance_fraction": 151
+  },
+  "status_counts": {
+    "usable": 150,
+    "no_pc_startlost": 9
+  },
+  "cohort_sha256": "13f71da8d915e7cb8047f214f86521d53f51c9c79fff193b7af662ab4b2793ab",
+  "fasta_sha256": "e49b92b3e4f321bf254c042f25b726d9931c4d74c7523e8b6bb530e63b0cfd4b",
+  "gtf_sha256": "83fba3e9b03f0b8c958f3595c6c350adc55f468abf8b0e47b6d5284cfe13a453",
+  "vep_sha256": "afcfc4acdb7d3b0fc7c5a7b605d693714eeb511fd720e9dd2f55fc823e7d2a63",
+  "output_sha256": "cbee58e500acb3580db74917b4ce81f687eafb63f53bfb79f06533b3c5e853d5"
+}
