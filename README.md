@@ -2,7 +2,7 @@
 
 StartGATE is a graph-attention framework for predicting the pathogenicity of human start-codon-loss (`start-loss`) single-nucleotide variants. By constructing a unified **93 bp spliced transcript window** (45 bp upstream + start codon 3 bp + 45 bp downstream coding region), StartGATE integrates per-nucleotide representations from three complementary sequence foundation models (**GPN-MSA** with `pos - 64` 128 bp alignment convention, **HyenaDNA**, and **CaLM**) and explicitly models long-range pairwise amino-acid **coevolution edges**, while jointly conditioning internal node representations and graph message passing on **13 transcript-level regulatory and alternative-translation-initiation annotations** (Kozak strength, downstream in-frame `ATG` rescue potential, MANE Select burden).
 
-![StartGATE Framework](./figs/StartGATE_framework.png)
+![StartGATE Framework](StartGATE/figs/StartGATE_framework.png)
 
 ## Repository Structure
 
